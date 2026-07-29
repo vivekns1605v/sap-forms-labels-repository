@@ -1,0 +1,20 @@
+# ==============================================================================
+# SAP Forms & Labels Repository (SFLR) - Python 3.13 Production Dependencies
+# ==============================================================================
+
+# --- Frontend Framework & HTTP Communication ---
+streamlit~=1.40.0          # Streamlit UI framework (Python 3.13 compatible)
+requests~=2.32.3           # HTTP client library for frontend-to-backend API calls
+
+# --- Backend API Framework & Server ---
+fastapi~=0.115.0           # Modern, fast web framework for building RESTful APIs
+uvicorn[standard]~=0.32.0  # Production ASGI server implementation for FastAPI
+python-multipart~=0.0.20   # Streaming multipart parser for handling file uploads
+pydantic~=2.10.0           # Fast data validation and settings management using Python type hints
+
+# --- Configuration ---
+python-dotenv~=1.0.1       # Reads key-value pairs from .env file into environment variables
+
+# --- Data & Excel Processing ---
+pandas~=2.2.3              # High-performance data manipulation and analysis library
+openpyxl~=3.1.5            # Excel file (.xlsx) reader and writer engine for Pandas
