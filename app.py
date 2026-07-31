@@ -14,12 +14,24 @@ st.divider()
 
 df = load_excel()
 
+# ---------------- Search ----------------
+search_text = st.text_input(
+    "🔍 Search Forms / Labels",
+    placeholder="Enter any keyword...",
+    key="search_box"
+)
+
+if search_text:
+    df = df[
+        df.astype(str)
+          .apply(lambda row: row.str.contains(search_text, case=False, na=False))
+          .any(axis=1)
+    ]
+# ----------------------------------------
+
 if df.empty:
-
     st.error("No data found.")
-
 else:
-
     st.success(f"Loaded {len(df)} records successfully!")
 
     st.dataframe(
